@@ -1,0 +1,6 @@
+@Api_Sincro_HostAddress = http://localhost:5081
+
+GET {{Api_Sincro_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
